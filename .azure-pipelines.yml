@@ -15,6 +15,6 @@ jobs:
                                      apt-get -y install sudo curl zip git;
                                      sh build.sh default;
                                      cd site;
-                                     zip -rq ../spark.zip *"
+                                     zip -rqy ../spark.zip *"
   - publish: $(System.DefaultWorkingDirectory)/spark.zip
     artifact: spark
